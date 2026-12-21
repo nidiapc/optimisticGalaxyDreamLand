@@ -1,0 +1,78 @@
+{
+  "okf_version": "0.1",
+  "id": "health.component.dnic",
+  "type": "component",
+  "title": "Dinitrosyl iron complexes (DNICs)",
+  "status": "active",
+  "version": "1.0.0",
+  "created": "2026-12-21",
+  "updated": "2026-12-21",
+  "summary": "Dinitrosyl iron complexes (DNICs) are protective molecules that gut bacteria can form from dietary nitrate (spinach, beets, other vegetables) and plant iron. Research from Karolinska Institutet shows the microbiome converts these dietary components into DNICs, which act as nitric oxide carriers with roles in vascular signaling, blood pressure regulation, and potentially anticancer defense.",
+  "tags": [
+    "DNIC",
+    "dinitrosyl iron complex",
+    "nitric oxide",
+    "gut microbiome",
+    "dietary nitrate",
+    "spinach",
+    "beets",
+    "iron",
+    "nitrite",
+    "vascular health",
+    "blood pressure",
+    "Karolinska Institutet",
+    "microbiome"
+  ],
+  "details": {
+    "what_it_is": "Dinitrosyl iron complexes (DNICs) are molecules in which iron binds two nitric oxide (NO) groups. Gut bacteria can synthesize them from dietary nitrate (abundant in spinach, beets, leafy greens) and iron.",
+    "how_they_form": "Dietary nitrate is reduced by oral and gut bacteria to nitrite, which in the presence of iron combines to form DNICs — a bioavailable reservoir of nitric oxide.",
+    "why_they_matter": [
+      "Act as stable nitric oxide carriers, supporting vasodilation and healthy blood pressure",
+      "NO signaling regulates immune response, mitochondrial function, and cell survival",
+      "Emerging evidence links DNIC formation to protective, potentially anticancer effects"
+    ],
+    "dietary_sources": [
+      "Nitrate-rich vegetables: spinach, beets, arugula, leafy greens",
+      "Plant-based iron sources"
+    ],
+    "good_for": [
+      "nitric oxide signaling",
+      "vascular health",
+      "blood pressure regulation",
+      "gut microbiome interaction",
+      "immune modulation",
+      "potential anticancer defense"
+    ]
+  },
+  "sources": [
+    {
+      "type": "article",
+      "platform": "Mercola",
+      "title": "Gut Bacteria May Transform Spinach, Beets, and Plant Iron Into Protective Compounds",
+      "date": "2026-11-20",
+      "file": "files/gut-bacteria-dnics-pdf.pdf",
+      "accessed_date": "2026-12-21"
+    },
+    {
+      "type": "research_news",
+      "platform": "Karolinska Institutet",
+      "title": "Gut bacteria convert dietary nitrate and iron into protective molecules",
+      "url": "https://news.ki.se/gut-bacteria-convert-dietary-nitrate-and-iron-into-protective-molecules"
+    }
+  ],
+  "relations": [
+    {
+      "id": "health.component.butyrate",
+      "type": "related",
+      "note": "Both are protective molecules produced by gut bacteria from dietary components"
+    }
+  ],
+  "files": [
+    {
+      "path": "files/gut-bacteria-dnics-pdf.pdf",
+      "kind": "source_pdf",
+      "format": "pdf",
+      "pages": 8
+    }
+  ]
+}
