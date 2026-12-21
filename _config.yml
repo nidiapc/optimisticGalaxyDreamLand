@@ -1,0 +1,36 @@
+# Site
+title: Optimistic Galaxy Dream Land
+description: Personal knowledge.
+
+# Theme (supported on GitHub Pages)
+remote_theme: pages-themes/cayman@v0.2.0
+
+# Plugins (all supported on GitHub Pages)
+plugins:
+  - jekyll-remote-theme
+  - jekyll-seo-tag
+  - jekyll-optional-front-matter
+  - jekyll-readme-index
+  - jekyll-relative-links
+  - jekyll-titles-from-headings
+  - jekyll-default-layout
+
+markdown: kramdown
+kramdown:
+  input: GFM
+
+# Extensionless URLs
+permalink: pretty
+
+# Render markdown files that have no front matter as pages
+optional_front_matter:
+  remove_originals: true
+
+# Use README.md as the home page
+readme_index:
+  remove_originals: true
+
+# Take each page's title from its first heading (rendered in the Cayman
+# header) and strip it from the content to avoid showing it twice
+titles_from_headings:
+  strip_title: true
